@@ -1,0 +1,4 @@
+# Install a matching PyTorch >= 2.6 and torchvision first, using the intended CUDA build.
+timm==1.0.29
+pytorch==3.3.0
+Pillow>=9.5
